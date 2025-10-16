@@ -6,13 +6,13 @@
 /*   By: mawelsch <mawelsch@student.42heilbronn.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/11 15:19:06 by mawelsch          #+#    #+#             */
-/*   Updated: 2025/10/14 15:20:41 by mawelsch         ###   ########.fr       */
+/*   Updated: 2025/10/15 15:45:29 by mawelsch         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 
-int		ft_strlen(const char *str);
+size_t	ft_strlen(const char *str);
 char	*ft_strdup(char *src);
 
 static void	ft_h_fill_sub(char *sub, char const *s, size_t sub_len)

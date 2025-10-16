@@ -6,7 +6,7 @@
 #    By: mawelsch <mawelsch@student.42heilbronn.    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/10 13:27:03 by mawelsch          #+#    #+#              #
-#    Updated: 2025/10/14 16:36:36 by mawelsch         ###   ########.fr        #
+#    Updated: 2025/10/16 16:27:34 by mawelsch         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -22,15 +22,14 @@ ft_toupper.c ft_isalpha.c ft_memchr.c ft_strchr.c ft_strncmp.c \
 ft_isascii.c ft_memcpy.c ft_strlcat.c ft_strrch.c ft_memcmp.c \
 ft_strnstr.c ft_atoi.c ft_calloc.c ft_strdup.c ft_substr.c \
 ft_strjoin.c ft_strtrim.c ft_split.c ft_itoa.c ft_strmapi.c \
-ft_putchar_fd.c ft_putstr_fd.c ft_putendl_fd.c ft_putnbr_fd.c ft_striteri.c
+ft_putchar_fd.c ft_putstr_fd.c ft_putendl_fd.c ft_putnbr_fd.c ft_striteri.c \
+ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstsize_bonus.c \
+ft_lstlast_bonus.c ft_lstadd_back_bonus.c ft_lstdelone_bonus.c \
+ft_lstclear_bonus.c ft_lstiter_bonus.c ft_lstmap_bonus.c \
+ft_ltoa.c
 
 OFILES = $(CFILES:.c=.o)
 
-C_BONUS_FILES = ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstsize_bonus.c \
-ft_lstlast_bonus.c ft_lstadd_back_bonus.c ft_lstdelone_bonus.c \
-ft_lstclear_bonus.c ft_lstiter_bonus.c ft_lstmap_bonus.c
-
-O_BONUS_FILES = $(C_BONUS_FILES:.c=.o)
 
 .PHONY: all clean fclean re bonus bonuslib
 
@@ -39,12 +38,8 @@ all: $(NAME)
 $(NAME) : $(OFILES)
 	ar rcs $(NAME) $(OFILES)
 
-bonus : $(O_BONUS_FILES)
-	ar rcs $(NAME) $(O_BONUS_FILES)
-
 clean:
 	rm -f $(OFILES)
-	rm -f $(O_BONUS_FILES)
 
 fclean: clean
 	rm -f $(NAME)
