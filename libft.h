@@ -13,6 +13,8 @@
 #ifndef LIBFT_H
 # define LIBFT_H
 # include <stddef.h>
+# include <stdarg.h>
+# include <stdlib.h>
 
 typedef struct s_list
 {
@@ -50,6 +52,7 @@ char	*ft_strtrim(char const *s1, char const *set);
 char	**ft_split(char	const *s, char c);
 char	*ft_itoa(int n);
 char	*ft_ltoa(long n);
+char	*ft_uitoa(unsigned int n);
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 void	ft_striteri(char *s, void (*f)(unsigned int, char*));
 void	ft_putchar_fd(char c, int fd);
@@ -68,5 +71,8 @@ void	ft_lstdelone(t_list *lst, void (*del)(void *));
 void	ft_lstclear(t_list **lst, void (*del)(void *));
 void	ft_lstiter(t_list *lst, void (*f)(void *));
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
+
+int		ft_printf(const char *s, ...);
+char	*get_next_line(int fd);
 
 #endif // LIBFT_H
